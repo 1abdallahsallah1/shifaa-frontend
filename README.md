@@ -39,30 +39,34 @@
 
 ```text
 shifaa-frontend/
-├── public/
-│   ├── favicon.svg
-│   └── icons.svg
-├── src/
-│   ├── assets/
-│   ├── App.css
-│   ├── App.tsx
-│   ├── index.css
-│   └── main.tsx
-├── index.html
-├── package.json
-├── package-lock.json
-├── tsconfig.json
-├── tsconfig.app.json
-├── tsconfig.node.json
-└── vite.config.ts
+├── README.md
+├── .gitignore
+└── frontend/
+    ├── public/
+    │   ├── favicon.svg
+    │   └── icons.svg
+    ├── src/
+    │   ├── assets/
+    │   ├── App.css
+    │   ├── App.tsx
+    │   ├── index.css
+    │   └── main.tsx
+    ├── index.html
+    ├── package.json
+    ├── package-lock.json
+    ├── tsconfig.json
+    ├── tsconfig.app.json
+    ├── tsconfig.node.json
+    └── vite.config.ts
 ```
 
 ---
 
 ## طريقة التشغيل محليًا (Local Setup)
 
-1. تثبيت الحزم المطلوبة:
+1. الدخول إلى مجلد الـ Frontend وتثبيت الحزم المطلوبة:
    ```bash
+   cd frontend
    npm install
    ```
 
